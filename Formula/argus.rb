@@ -2,28 +2,28 @@
 class Argus < Formula
   desc "Capture what AI coding agents actually did, and export it as OTLP/JSON"
   homepage "https://github.com/boogy/argus"
-  version "0.8.2"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/boogy/argus/releases/download/v0.8.2/argus-0.8.2-aarch64-apple-darwin.tar.gz"
-      sha256 "d47a71d9e3bcb89d93291298800d06c7d98a028d8f871205f4dbcf67bc42b949"
+      url "https://github.com/boogy/argus/releases/download/v0.9.0/argus-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2b004880a3aaaa267c8b535a6d4146521d53860a3f9e70ed4bccea7f5a1ac0d0"
     end
     on_intel do
-      url "https://github.com/boogy/argus/releases/download/v0.8.2/argus-0.8.2-x86_64-apple-darwin.tar.gz"
-      sha256 "6cabbbf37ec5678718346d9bf4edc520a5921cc4eb8fea818bb45324a4ab7c86"
+      url "https://github.com/boogy/argus/releases/download/v0.9.0/argus-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "25110920416ef3dd9c502bbdaa2319c978152205b9463cf9f9e77b4ebc84ee33"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/boogy/argus/releases/download/v0.8.2/argus-0.8.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d5b62f59d2a3e82b37fe2da7f2e007b1521d4eeb48771500c3884f199722ea21"
+      url "https://github.com/boogy/argus/releases/download/v0.9.0/argus-0.9.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "89d6a6e8eae2d5c692d2b6b747b97b5ec1eac32bfd3569370d8bd83e276dbed9"
     end
     on_intel do
-      url "https://github.com/boogy/argus/releases/download/v0.8.2/argus-0.8.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "19cae6e2a1ac18e0d3c11d737b70455b721308ea3811dd8e957e2c12348109ae"
+      url "https://github.com/boogy/argus/releases/download/v0.9.0/argus-0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0880068dd97ff0d0a458d95832029bbd73f826f086bfeee362db34eaeebe9f3d"
     end
   end
 
